@@ -34,7 +34,7 @@ If ArchiveData.OpenResult = $ERAR_SUCCESS Then
     
     Printl "Test File: " . HeaderData.FileNameW
   Wend
-end if
+End If
 
 RARCloseArchive(hRARArchiveHandle)
 
@@ -78,7 +78,7 @@ If ArchiveData.OpenResult = $ERAR_SUCCESS Then
     
     Printl "Test File: " . HeaderData.FileNameW
   Wend
-end if
+End If
 
 UnRAR.CloseArchive(hRARArchiveHandle)
 
