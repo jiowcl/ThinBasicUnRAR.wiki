@@ -3,7 +3,7 @@
 ## Callback Function
 
 ```vb
-function UnRARCallbackProc(Byval msg As Integer, Byval UserData As Integer, Byval P1 As Long, Byval P2 As Long)
+Function UnRARCallbackProc(Byval msg As Integer, Byval UserData As Integer, Byval P1 As Long, Byval P2 As Long) As Long
   Select Case Msg
   Case $UCM_PROCESSDATA
   Case $UCM_CHANGEVOLUMEW
@@ -39,7 +39,7 @@ ArchiveData.CmtBuf = ""
 ArchiveData.CmtBufSize = 0
 
 ' Callback Function
-function UnRARCallbackProc(Byval msg As Integer, Byval UserData As Integer, Byval P1 As Long, Byval P2 As Long)
+Function UnRARCallbackProc(Byval msg As Integer, Byval UserData As Integer, Byval P1 As Long, Byval P2 As Long) As Long
   Select Case Msg
   Case $UCM_PROCESSDATA
   Case $UCM_CHANGEVOLUMEW
@@ -96,7 +96,7 @@ ArchiveData.CmtBuf = ""
 ArchiveData.CmtBufSize = 0
 
 ' Callback Function
-function UnRARCallbackProc(Byval msg As Integer, Byval UserData As Integer, Byval P1 As Long, Byval P2 As Long)
+Function UnRARCallbackProc(Byval msg As Integer, Byval UserData As Integer, Byval P1 As Long, Byval P2 As Long) As Long
   Select Case Msg
   Case $UCM_PROCESSDATA
   Case $UCM_CHANGEVOLUMEW
@@ -118,7 +118,7 @@ If ArchiveData.OpenResult = $ERAR_SUCCESS Then
     
     Printl "Test File: " . HeaderData.FileNameW
   Wend
-end if
+End If
 
 UnRAR.CloseArchive(hRARArchiveHandle)
 
